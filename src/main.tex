@@ -1,0 +1,90 @@
+%! Author = grays
+%! Date = 4/2/2026
+
+% Preamble
+\documentclass[aps,prl,reprint,groupedaddress]{revtex4-2}
+
+% Packages
+\usepackage{graphicx} % Include figure files
+\usepackage{dcolumn}  % Align table columns on decimal point
+\usepackage{bm}       % bold math
+\usepackage{hyperref}
+\usepackage{amsmath}
+
+% Document
+\begin{document}
+
+\title{Full REVTeX Template Example}
+
+\author{Your Name}
+\affiliation{Your Institution, Address, City, State ZIP, Country}
+
+\date{\today}
+
+\begin{abstract}
+This is the abstract section. It provides a brief summary of the research, methods, and results. It should be concise and clearly state the main findings of the paper.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:introduction}
+This is the introduction section. Here you introduce the background of the study, the motivation, and the main objectives. You might want to cite some relevant literature \cite{einstein1905}.
+
+\section{Methods}\label{sec:methods}
+
+\subsection{Experimental Setup}\label{subsec:experimental-setup}
+In this subsection, we detail the experimental setup used to obtain the data.
+
+\subsection{Data Analysis}\label{subsec:data-analysis}
+This subsection explains how the data analysis was performed.
+
+\section{Results and Discussion}\label{sec:results-and-discussion}
+Here we present the results of our study.
+
+\subsection{Equations}\label{subsec:equations}
+This is an example of an inline equation: $E=mc^2$. Below is a displayed equation:
+\begin{equation}
+    \nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t}
+    \label{eq:faraday}
+\end{equation}
+Equation \ref{eq:faraday} is Faraday's law of induction.
+
+\subsection{Figures}\label{subsec:figures}
+Here is an example of how to include a figure.
+\begin{figure}[htbp]
+    \centering
+    % \includegraphics[width=\linewidth]{example-image}
+    \caption{This is an example figure caption. It describes what the figure is showing.}
+    \label{fig:example_figure}
+\end{figure}
+As seen in Fig.~\ref{fig:example_figure}, the data trends upwards.
+
+\subsection{Tables}\label{subsec:tables}
+Here is an example of a table.
+\begin{table}[htbp]
+    \caption{This is an example table caption.}
+    \label{tab:example_table}
+    \begin{ruledtabular}
+    \begin{tabular}{lcd}
+        \textrm{Left}&
+        \textrm{Centered}&
+        \multicolumn{1}{c}{\textrm{Decimal}}\\
+        \colrule
+        1 & 2 & 3.14159\\
+        4 & 5 & 6.283\\
+    \end{tabular}
+    \end{ruledtabular}
+\end{table}
+Table~\ref{tab:example_table} summarizes the parameters used.
+
+\section{Conclusion}\label{sec:conclusion}
+
+The conclusion summarizes the main findings and discusses potential future work.
+
+\begin{acknowledgments}
+We acknowledge support from the Funding Agency under Grant No. XXXXXX. We also thank Jane Doe for helpful discussions.
+\end{acknowledgments}
+
+\bibliography{main}
+
+\end{document}
